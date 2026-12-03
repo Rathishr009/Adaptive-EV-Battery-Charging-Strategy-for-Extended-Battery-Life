@@ -1,0 +1,479 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>VoltCare | Smart EV Battery Management</title>
+
+    <link rel="stylesheet" href="voltcare.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">⚡ VoltCare</div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#dashboard">Dashboard</a>
+            <a href="#features">Features</a>
+            <a href="#about">About</a>
+        </nav>
+
+        <button class="nav-btn" onclick="startCharging()">
+            Start Charging
+        </button>
+    </header>
+
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+                <span class="tag">⚡ NEXT-GENERATION EV TECHNOLOGY</span>
+
+                <h1>
+                    Smarter Charging.<br>
+                    <span>Longer Battery Life.</span>
+                </h1>
+
+                <p>
+                    Experience intelligent EV battery management
+                    with adaptive charging, real-time monitoring
+                    and advanced battery protection.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#dashboard" class="primary-btn">
+                        Explore Dashboard →
+                    </a>
+
+                    <a href="#features" class="secondary-btn">
+                        Discover Features
+                    </a>
+                </div>
+
+                <div class="hero-stats">
+                    <div>
+                        <h2>AI</h2>
+                        <p>Smart Analysis</p>
+                    </div>
+
+                    <div>
+                        <h2>24/7</h2>
+                        <p>Battery Monitoring</p>
+                    </div>
+
+                    <div>
+                        <h2>100%</h2>
+                        <p>Smart Protection</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="battery-card">
+                    <div class="battery-icon">🔋</div>
+                    <p>BATTERY STATUS</p>
+                    <h2>85%</h2>
+                    <div class="progress">
+                        <div></div>
+                    </div>
+                    <span>● Battery in excellent condition</span>
+                </div>
+
+                <div class="floating-card">
+                    ⚡ Adaptive Charging Active
+                </div>
+            </div>
+
+<div class="graph-card">
+    <div class="graph-heading">
+        <div>
+            <span>BATTERY ANALYTICS</span>
+            <h2>Charging Performance</h2>
+        </div>
+        <span class="live-label">● LIVE DATA</span>
+    </div>
+
+    <div class="graph-stats">
+        <div>
+            <p>Current Battery</p>
+            <h3 id="graphBattery">85%</h3>
+        </div>
+        <div>
+            <p>System Status</p>
+            <h3>Optimal</h3>
+        </div>
+    </div>
+
+    <div class="chart-container">
+        <canvas id="batteryChart"></canvas>
+    </div>
+</div>
+
+        </section>
+
+        <section class="dashboard" id="dashboard">
+            <div class="section-heading">
+                <span>LIVE MONITORING</span>
+                <h2>Battery Dashboard</h2>
+                <p>Monitor your EV battery performance in one place.</p>
+            </div>
+
+            <div class="dashboard-grid">
+
+                <div class="data-card">
+                    <p>Battery Level</p>
+                    <h2 id="battery">85%</h2>
+                    <span>Current charge</span>
+                </div>
+
+                <div class="data-card">
+                    <p>Temperature</p>
+                    <h2 id="temperature">32°C</h2>
+                    <span>Battery temperature</span>
+                </div>
+
+                <div class="data-card">
+                    <p>Battery Health</p>
+                    <h2 id="health">96%</h2>
+                    <span>Overall battery condition</span>
+                </div>
+
+                <div class="data-card">
+                    <p>Charging Mode</p>
+                    <h2 id="mode">Adaptive</h2>
+                    <span>Smart charging system</span>
+                </div>
+
+            </div>
+
+            <button class="primary-btn" onclick="startCharging()">
+                ⚡ Start Smart Charging
+            </button>
+
+            <p id="chargingStatus" class="charging-status">
+                System ready. Waiting to start charging.
+            </p>
+        </section>
+
+<!-- EV CHARGING ILLUSTRATION -->
+
+<section class="ev-showcase" id="ev-showcase">
+
+    <div class="ev-info">
+        <span class="tag">THE FUTURE IS ELECTRIC</span>
+
+        <h2>Power Your Journey.<br>
+            <span>Protect Your Battery.</span>
+        </h2>
+
+        <p>
+            Experience intelligent electric vehicle charging
+            with advanced battery monitoring and adaptive
+            energy management.
+        </p>
+
+        <div class="ev-points">
+            <div>⚡ Intelligent Energy Flow</div>
+            <div>🔋 Advanced Battery Protection</div>
+            <div>🌱 Sustainable Mobility</div>
+        </div>
+    </div>
+
+    <div class="ev-visual">
+
+        <div class="energy-orbit orbit-one"></div>
+        <div class="energy-orbit orbit-two"></div>
+
+        <div class="ev-glow"></div>
+
+        <div class="ev-car">
+            <div class="car-window"></div>
+            <div class="car-body"></div>
+            <div class="car-light"></div>
+            <div class="wheel wheel-one"></div>
+            <div class="wheel wheel-two"></div>
+        </div>
+
+        <div class="charging-station">
+            <div class="station-screen">⚡</div>
+            <div class="station-light"></div>
+        </div>
+
+        <div class="energy-label">⚡ SMART ENERGY FLOW</div>
+
+    </div>
+
+</section>
+
+<!-- SMART ENERGY ANALYTICS -->
+
+<section class="energy-analytics" id="energy-analytics">
+
+    <div class="section-heading">
+        <span>INTELLIGENT ENERGY MANAGEMENT</span>
+        <h2>Smart Energy Analytics</h2>
+        <p>Understand your EV charging performance through smart data visualization.</p>
+    </div>
+
+    <div class="energy-cards">
+
+        <div class="energy-card">
+            <div class="energy-icon">⚡</div>
+            <p>Total Energy Used</p>
+            <h2>42.8 <small>kWh</small></h2>
+            <span>Weekly energy consumption</span>
+        </div>
+
+        <div class="energy-card">
+            <div class="energy-icon">📈</div>
+            <p>Charging Efficiency</p>
+            <h2>94.5%</h2>
+            <span>Energy utilization rate</span>
+        </div>
+
+        <div class="energy-card">
+            <div class="energy-icon">🌱</div>
+            <p>Energy Saved</p>
+            <h2>12.6 <small>kWh</small></h2>
+            <span>Estimated energy savings</span>
+        </div>
+
+    </div>
+
+    <div class="energy-chart-panel">
+
+        <div class="energy-chart-header">
+            <div>
+                <span>PERFORMANCE OVERVIEW</span>
+                <h3>Weekly Energy Consumption</h3>
+            </div>
+
+            <div class="chart-status">● ANALYTICS</div>
+        </div>
+
+        <div class="energy-chart">
+            <div class="energy-bar">
+                <div style="height:45%"></div>
+                <span>Mon</span>
+            </div>
+
+            <div class="energy-bar">
+                <div style="height:70%"></div>
+                <span>Tue</span>
+            </div>
+
+            <div class="energy-bar">
+                <div style="height:55%"></div>
+                <span>Wed</span>
+            </div>
+
+            <div class="energy-bar">
+                <div style="height:85%"></div>
+                <span>Thu</span>
+            </div>
+
+            <div class="energy-bar">
+                <div style="height:65%"></div>
+                <span>Fri</span>
+            </div>
+
+            <div class="energy-bar">
+                <div style="height:95%"></div>
+                <span>Sat</span>
+            </div>
+
+            <div class="energy-bar">
+                <div style="height:50%"></div>
+                <span>Sun</span>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="energy-insight">
+        <div class="insight-icon">🧠</div>
+        <div>
+            <h3>Smart Energy Insight</h3>
+            <p>
+                Adaptive charging can help optimize energy usage
+                and reduce unnecessary battery stress.
+            </p>
+        </div>
+    </div>
+
+</section>
+
+<!-- BATTERY HEALTH MONITOR -->
+<!-- TEMPERATURE MONITORING -->
+<section class="temperature-section">
+    <div class="section-heading">
+        <span>REAL-TIME MONITORING</span>
+        <h2>Battery Temperature Control</h2>
+        <p>Monitor battery temperature and maintain safer charging conditions.</p>
+    </div>
+
+    <div class="temperature-panel">
+        <div class="temperature-icon">🌡️</div>
+        <div>
+            <span class="temperature-label">CURRENT TEMPERATURE</span>
+            <h2 id="tempVisualValue">31°C</h2>
+            <p id="tempStatus">Temperature is within the normal range.</p>
+        </div>
+        <div class="temperature-indicator">
+            <span></span>
+            NORMAL
+        </div>
+    </div>
+</section>
+<section class="health-section">
+
+    <div class="section-heading">
+        <span>ADVANCED BATTERY MONITORING</span>
+        <h2>Battery Health Analysis</h2>
+        <p>Monitor battery condition and charging performance.</p>
+    </div>
+
+    <div class="health-panel">
+
+        <div class="health-gauge">
+            <svg viewBox="0 0 200 200">
+                <circle cx="100" cy="100" r="80"
+                    class="gauge-bg"/>
+                <circle cx="100" cy="100" r="80"
+                    class="gauge-progress"/>
+            </svg>
+
+            <div class="gauge-value">
+                <h2>96%</h2>
+                <p>Battery Health</p>
+            </div>
+        </div>
+
+        <div class="health-details">
+            <h2>Excellent Condition</h2>
+            <p>Your battery is currently showing excellent
+            simulated health status.</p>
+
+            <div class="health-item">
+                <span>Battery Capacity</span>
+                <strong>96%</strong>
+            </div>
+
+            <div class="health-item">
+                <span>Temperature Status</span>
+                <strong>Normal</strong>
+            </div>
+
+            <div class="health-item">
+                <span>Charging Mode</span>
+                <strong>Adaptive</strong>
+            </div>
+
+            <div class="health-item">
+                <span>Protection Status</span>
+                <strong>Active</strong>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="dashboard" id="recommendations">
+
+    <div class="section-heading">
+        <span>SMART INTELLIGENCE</span>
+        <h2>Battery Recommendations</h2>
+        <p>Intelligent suggestions for better battery performance.</p>
+    </div>
+
+    <div class="feature-grid">
+
+        <div class="feature-card">
+            <div>🧠</div>
+            <h3>AI Recommendation</h3>
+            <p>Adaptive charging can help reduce unnecessary battery stress.</p>
+        </div>
+
+        <div class="feature-card">
+            <div>🌡️</div>
+            <h3>Temperature Alert</h3>
+            <p>Monitor battery temperature and avoid charging outside safe limits.</p>
+        </div>
+
+        <div class="feature-card">
+            <div>🔋</div>
+            <h3>Charging Advice</h3>
+            <p>Follow the battery manufacturer's recommended charging limits.</p>
+        </div>
+
+        <div class="feature-card">
+            <div>🛡️</div>
+            <h3>Battery Safety</h3>
+            <p>Use a compatible battery management system for safe charging.</p>
+        </div>
+
+    </div>
+
+</section>
+
+        <section class="features" id="features">
+            <div class="section-heading">
+                <span>WHY VOLTCARE?</span>
+                <h2>Intelligent Battery Protection</h2>
+            </div>
+
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div>🔋</div>
+                    <h3>Adaptive Charging</h3>
+                    <p>Adjust charging behaviour according to battery conditions.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div>🌡️</div>
+                    <h3>Temperature Control</h3>
+                    <p>Monitor battery temperature and identify overheating risks.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div>🛡️</div>
+                    <h3>Battery Protection</h3>
+                    <p>Help reduce battery stress and improve battery lifespan.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div>📊</div>
+                    <h3>Smart Analytics</h3>
+                    <p>View battery performance and charging information.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <h2>Powering a Smarter Electric Future.</h2>
+            <p>
+                VoltCare combines intelligent charging strategies
+                and battery monitoring to support safer,
+                more efficient electric vehicle charging.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="logo">⚡ VoltCare</div>
+        <p>© 2026 VoltCare. Smart Energy. Better Future.</p>
+    </footer>
+
+    <script src="voltcare.js"></script>
+</body>
+</html>
